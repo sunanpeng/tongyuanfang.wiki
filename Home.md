@@ -1,47 +1,30 @@
-# **省心借条APP**
+# **家畜农场管理**
 
-## technical support：
+# 技术支持：
 
-number：+86 18804620801
+电话：+86 13996958812
 
-e-mail：narooshahth@hotmail.com
+电子邮件：farmmanageddd@163.com
 
-## User registration and app privacy agreement：
+# 用户注册和应用隐私协议：
 
-This software respects and protects the privacy of all users of the service. In order to provide you with more accurate and personalized services, the software will use and disclose your personal information in accordance with the provisions of this privacy policy. However, this software will treat this information with a high degree of diligence and prudence. Unless otherwise specified in this privacy policy, the software will not disclose or provide such information to third parties without your prior permission. This privacy policy will be updated from time to time. When you agree to the use agreement of this software service, you shall be deemed to have agreed to all contents of this privacy policy. This privacy policy is an integral part of this software service use agreement.
+该软件尊重和保护服务的所有用户的隐私。为了为您提供更准确、个性化的服务，软件将根据本隐私政策的规定使用和披露您的个人信息。然而，该软件将以高度的勤奋和谨慎的态度对待这些信息。除非本隐私政策另有规定，否则未经您事先许可，软件将不会向第三方披露或提供此类信息。此隐私策略将不时更新。如果您同意本软件服务的使用协议，则应视为您已同意本隐私政策的所有内容。此隐私策略是本软件服务使用协议的组成部分。
 
+适用范围
+a） 当您使用该软件的网络服务时，软件会自动接收和记录手机上的信息，包括但不限于您的健康数据、使用的语言、访问日期和时间、软硬件特征信息以及您需要的网页记录；
 
-1. Scope of application
+信息的使用
+a） 获得数据后，软件会将其上载到服务器以生成排名数据，以便您更好地使用该服务。
 
+信息披露
+a） 此软件不会向不受信任的第三方披露您的信息。
 
-a) When you use the network service of the software, the software automatically receives and records the information on your mobile phone, including but not limited to your health data, language used, access date and time, software and hardware characteristic information, and web page records you need;
+b） 根据法律的有关规定或者行政、司法机关的要求，向第三人或者行政、司法机关披露；
 
+c） 如果您违反中国相关法律、法规或规章制度，则需要向第三方披露；
 
-2. Use of information
+信息存储和交换
+软件收集的有关您的信息和数据将存储在软件和/或其附属公司的服务器上。这些信息和数据可以传输到您的国家、地区或软件收集信息和数据的地方，并访问、存储和显示在国外。
 
-
-a) After obtaining your data, the software will upload it to the server to generate your ranking data, so that you can better use the service.
-
-
-3. Information disclosure
-
-
-a) This software will not disclose your information to untrusted third parties.
-
-
-b) According to the relevant provisions of the law or the requirements of the administrative or judicial organs, disclose to the third party or the administrative or judicial organs;
-
-
-c) If you violate the relevant laws, regulations or rules of China, you need to disclose to a third party;
-
-
-4. Information storage and exchange
-
-
-The information and data about you collected by the software will be stored on the servers of the software and / or its affiliated companies. These information and data may be transmitted to your country, region or the place where the information and data are collected by the software, and accessed, stored and displayed abroad.
-
-
-5. Information security
-
-
-a) When using this software network service for online transactions, it is inevitable for you to disclose your personal information, such as contact information or postal address, to the trading partner or potential trading partner. Please protect your personal information properly and provide it to others only when necessary. If you find your personal information leaked, please contact the customer service of the software immediately so that the software can take corresponding measures
+信息安全
+a） 当您将此软件网络服务用于在线交易时，您不可避免地要向交易伙伴或潜在交易伙伴披露您的个人信息，如联系信息或邮政地址。请妥善保护您的个人信息，并在必要时提供给他人。如果发现个人信息泄露，请立即联系软件客服，以便软件采取相应措施
